@@ -1,0 +1,6 @@
+[submodule "models/deim"]
+	path = models/deim
+	url = https://github.com/Intellindust-AI-Lab/DEIM.git
+[submodule "models/dfine"]
+	path = models/dfine
+	url = https://github.com/Peterande/D-FINE.git
